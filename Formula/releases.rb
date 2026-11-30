@@ -1,26 +1,26 @@
 class Releases < Formula
   desc "Changelog and release-notes registry for developers and AI agents"
   homepage "https://releases.sh"
-  version "0.85.0"
+  version "0.85.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/buildinternet/releases/releases/download/v#{version}/releases-darwin-arm64.gz"
-      sha256 "ddda48d5d901f5034e7e921666cb0925d5b45aca803b041c4aa99563f0301727"
+      sha256 "97af3b7c1b847a7fc0fa86d6f5b7d7fe7959640e6302e318124a594064a82126"
     else
       url "https://github.com/buildinternet/releases/releases/download/v#{version}/releases-darwin-x64.gz"
-      sha256 "0780fbb57bfdc165680fff1d60e440ad591a6abf64ca7ee1451c88a10c7f2884"
+      sha256 "945e8f517f413c83da63fb7a90842c872f9e7d4b16c99f360b37317d3c9c4ded"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/buildinternet/releases/releases/download/v#{version}/releases-linux-arm64.gz"
-      sha256 "ba51c90b16ada9899f8111b6420ba32776d4e5c23404543aa58abca7edbc8732"
+      sha256 "47f121c182c68f3deafd9471b5e0c27f95d251095938e5fa9583ffc585eb79b0"
     else
       url "https://github.com/buildinternet/releases/releases/download/v#{version}/releases-linux-x64.gz"
-      sha256 "b3da22c7a0f9c0664b2de020d6fe77039009ec6c0370d3c1ec77660e86d5c608"
+      sha256 "4c1eb3306edba4fd0fdedcf36738c712c70782ae0145658eff80e59076241a6d"
     end
   end
 
